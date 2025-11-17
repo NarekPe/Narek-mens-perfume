@@ -3,7 +3,7 @@ const CATALOG = [
 		"id": "el1",
 		"name": "Burberry Hero Parfum Intense",
 		"img": "/img/catalog/Burberry_Hero_Parfum_Intense.jpg",
-		"price": 999
+		"price": 99999
 	},
 	{
 		"id": "el2",
