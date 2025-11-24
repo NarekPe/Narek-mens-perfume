@@ -4,7 +4,7 @@ class LocalStorageUtil {
 	}
 
 	getProducts() {
-		const productsLocalStorage = localStorage.gitItem(this.keyName);
+		const productsLocalStorage = localStorage.getItem(this.keyName);
 		if (productsLocalStorage !== null) {
 			return JSON.parse(productsLocalStorage);
 		}
@@ -29,4 +29,4 @@ class LocalStorageUtil {
 	}
 }
 
-const LocalStorageUtil = new LocalStorageUtil();
+const localStorageUtil = new LocalStorageUtil();
