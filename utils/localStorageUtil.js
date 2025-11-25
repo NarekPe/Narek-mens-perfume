@@ -11,10 +11,10 @@ class LocalStorageUtil {
 		return [];
 	}
 
-	putProducts() {
+	putProducts(id) {
 		let products = this.getProducts();
 		let pushProducts = false;
-		const index = products.indexOF(id);
+		const index = products.indexOf(id);
 
 		if (index === - 1) {
 			products.push(id);
