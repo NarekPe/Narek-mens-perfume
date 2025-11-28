@@ -1,10 +1,10 @@
-class Spiner {
+class Spinner {
 
 	render() {
 		const html = `
-		<div class="spinner-container">
-			<img class="spinner__image" src="components/Spinner/img/spinner.svg" />
-		</div>
+			<div class="spinner-container">
+				<img class="spinner__image" src="componenets/spinner/img/spinner.svg" />
+			</div>
 		`;
 		ROOT_SPINNER.innerHTML = html;
 	}
@@ -12,4 +12,4 @@ class Spiner {
 }
 
 const spinnerPage = new Spinner();
-spinnerPage
+spinnerPage.render();
