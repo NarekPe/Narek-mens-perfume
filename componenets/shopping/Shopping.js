@@ -38,6 +38,7 @@ class Shopping {
 			</div>
 		`;
 		ROOT_SHOPPING.innerHTML = html;
+
 	}
 
 }
